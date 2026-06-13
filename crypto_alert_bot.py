@@ -4,8 +4,8 @@ import aiohttp
 from datetime import datetime
 import os
 
-BOT_TOKEN = "8516279480:AAGuTuB9lTKAtPMhlYJ-kElrXSVoLyWj6Og"
-CHAT_ID = "76873824"
+BOT_TOKEN = os.environ.get("BOT_TOKEN")
+CHAT_ID = os.environ.get("CHAT_ID")
 
 ALERTS_FILE = "alerts.json"
 CHECK_INTERVAL = 60
